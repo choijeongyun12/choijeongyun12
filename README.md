@@ -11,7 +11,7 @@ Autonomous Driving · Embedded Systems · End-to-End Driving · Automotive Softw
 
 🌱 Active member of [SEA:ME@KOREA](https://auto.kookmin.ac.kr/campus/student_activities/seame), an automotive software study club.
 
-📫 Reach me at **putyelly05@gmail.com**
+📫 Reach me at **putyelly@kookmin.ac.kr**
 
 🛠️ **Tech Stack**
 
